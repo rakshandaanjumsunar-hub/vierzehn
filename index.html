@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VierZehn💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="floating-hearts">
+    <span>💖</span>
+    <span>💕</span>
+    <span>💗</span>
+    <span>💘</span>
+    <span>❤️</span>
+    <span>💞</span>
+    <span>💓</span>
+    <span>💝</span>
+</div>
+
+<!-- Floating Hearts -->
+<div class="hearts"></div>
+
+<!-- PAGE 1 -->
+<section id="page1" class="page">
+    <h1>Heyyy My Tsuki kuki💕</h1>
+
+    <div class="images">
+        <img src="me.png" alt="Me">
+        <img src="him.png" alt="Him">
+    </div>
+
+    <p>
+        Ahhhhh! You stepped into my life as MY Bestest Nakama, teasing, teaching and making all the moments that made me trust Friendship and a human again (YOU). But this nakama ship sailed into a deep ocean of love. Love that is real, vast and beautifully never ending 
+    </p>
+
+    <a href="#page2" class="btn">Next 💕</a>
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2" class="page">
+    <h2>Just a few things first… 💌</h2>
+<form id="valForm" action="https://formspree.io/f/xeezkjwn" method="POST">
+
+        <input type="text" name="Q1" placeholder="What Am I to You??😌" required>
+        <input type="text" name="Q2" placeholder="What made you realise Damn I Love Her? 💕" required>
+        <input type="text" name="Q3" placeholder="Our cutest memory 🥰" required>
+        <input type="text" name="Q4" placeholder="Things you adore about me 💖" required>
+        <input type="text" name="Q5" placeholder="Write a Paragraph for me🤣🙈" required>
+
+        <button type="submit" class="btn">Submit ➜</button>
+    </form>
+
+   </section>
+
+<!-- PAGE 3 -->
+<section id="page3" class="page">
+    <div class="images">
+        <img src="us.png" alt="Us">
+    </div>
+
+    <h2>Will you be my Valentine? 💘</h2>
+
+    <div class="buttons">
+        <a href="#yes" class="btn yes">YES 💕</a>
+        <a href="#no" class="btn no">NO 🙈</a>
+    </div>
+</section>
+
+<!-- YES PAGE -->
+<section id="yes" class="page">
+    <h1>Obviously Its A Yes 😘💖</h1>
+
+    <div class="images">
+        <img src="yes.png" alt="yes">
+    </div>
+
+    <p>
+        You Lucky Baaka!😘 Be Grateful for having The most Romantic Human in The World as  Your Partner. I Know you are smiling now. Stop that and put some work to that lazy ass of yours for this Valentine's Day.And I must mention something serious and pirra touching line now, "I choose you.Today. Tomorrow. Always and In Every freaking Janma, My Valentine, my Baaka"💕🌙🧿
+    </p>
+ <a href="#page3" class="btn"> You Can Check What's in No Option ➜</a>
+
+</section>
+
+<!-- NO PAGE -->
+<section id="no" class="page">
+    <h1>EXCUSE ME? Guddha Balisinda Baby🤨</h1>
+
+    <div class="images">
+        <img src="no.png" alt="no">
+           </div>
+
+    <p>
+        IKR! No paina kuda click chestav ah guddha ki athrutha ekkuva. Whatever you choose, Where ever you are, You are stuck with me. So hereby, You have me as your VALENTINE. Ipoyindi inka idhe ekkuva neeku. Moosukoni idhi moosi ela undho invitation text chey. Aishiteruuuuuuu my kuki baaakaaaaa💕🌙🧿
+    </p>
+</section>
+
+<script>
+document.getElementById("valForm").addEventListener("submit", function(e) {
+  e.preventDefault(); // stop page reload
+
+  fetch(this.action, {
+    method: "POST",
+    body: new FormData(this),
+    headers: { "Accept": "application/json" }
+  });
+
+  location.hash = "page3"; // go to next page
+});
+</script>
+</body>
+</html>
